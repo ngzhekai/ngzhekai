@@ -1,7 +1,7 @@
 
 <a href="https://github.com/ngzhekai/github-readme-stats/"> <img height=200 align="center" src="https://github-stats-ngzhekai.vercel.app/api?username=ngzhekai&show_icons=true&count_private=true&theme=dracula&hide_border=true" /> </a> <a href="https://github.com/ngzhekai/github-readme-stats/"> <img height=200 align="center" src="https://github-stats-ngzhekai.vercel.app/api/top-langs/?username=ngzhekai&layout=donut&theme=dracula&hide_border=true" /> </a>
 
-<h3 align=center> <b><q>Find something you love and do it better than everyone else.</q></b> -<em>Gurbaksh Chahal</em> </h3> <div align=center> <blockquote> Updated on 03/12/2026 - (UTC) 12:18:24</blockquote> </div>
+<h3 align=center> <b><q>Don't let your mind stop you.</q></b> -<em>Steve Harvey</em> </h3> <div align=center> <blockquote> Updated on 03/12/2026 - (UTC) 22:23:46</blockquote> </div>
 <div align="center"> <img src= "https://spotify-readme-ngzhekai.vercel.app/api?scan=true&theme=dark" /> </div>
 
 <p align="center"> <img src="https://skillicons.dev/icons?i=js,ts,svelte,py,cpp,html,css,bootstrap,react,postgres,mysql,tailwind,nodejs,vercel,nextjs,fastapi,androidstudio,linux,postman,git,neovim,githubactions&perline=11" /> </p>
