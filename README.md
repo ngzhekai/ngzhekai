@@ -1,7 +1,7 @@
 
 <a href="https://github.com/ngzhekai/github-readme-stats/"> <img height=200 align="center" src="https://github-stats-ngzhekai.vercel.app/api?username=ngzhekai&show_icons=true&count_private=true&theme=dracula&hide_border=true" /> </a> <a href="https://github.com/ngzhekai/github-readme-stats/"> <img height=200 align="center" src="https://github-stats-ngzhekai.vercel.app/api/top-langs/?username=ngzhekai&layout=donut&theme=dracula&hide_border=true" /> </a>
 
-<h3 align=center> <b><q>Don't set your own goals by what other people make important.</q></b> -<em>Lolly Daskal</em> </h3> <div align=center> <blockquote> Updated on 26/12/2026 - (UTC) 03:29:38</blockquote> </div>
+<h3 align=center> <b><q>Don't let the silly little dramas of each day get you down. For you are here to do great things.</q></b> -<em>Ralph Marston</em> </h3> <div align=center> <blockquote> Updated on 26/12/2026 - (UTC) 16:02:35</blockquote> </div>
 <div align="center"> <img src= "https://spotify-readme-ngzhekai.vercel.app/api?scan=true&theme=dark" /> </div>
 
 <p align="center"> <img src="https://skillicons.dev/icons?i=js,ts,svelte,py,cpp,html,css,bootstrap,react,postgres,mysql,tailwind,nodejs,vercel,nextjs,fastapi,androidstudio,linux,postman,git,neovim,githubactions&perline=11" /> </p>
